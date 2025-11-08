@@ -15,6 +15,7 @@
           "options": {
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
+            "outputPath": "dist/invoice-chiefex",
             "assets": [
               {
                 "glob": "**/*",
@@ -32,6 +33,7 @@
           },
           "configurations": {
             "production": {
+              "outputPath": "dist/invoice-chiefex",
               "budgets": [
                 {
                   "type": "initial",
@@ -83,6 +85,9 @@
               "src/styles.css"
             ]
           }
+        },
+        "deploy": {
+          "builder": "angular-cli-ghpages:deploy"
         }
       }
     }
